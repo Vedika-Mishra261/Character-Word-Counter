@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Counter - Character and Word Counter</title>
+  <meta name="description" content="A simple tool to count characters, words, and sentences in your text.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+
+    <!-- Page header -->
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <div>
+          <p class="brand-name">Text Counter</p>
+          <p class="brand-tagline">Count characters, words and sentences</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main white card -->
+    <section class="card" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">Text tools</p>
+        <h1 id="page-title">Character and Word Counter</h1>
+        <p class="intro-text">
+          Type or paste your text below. Your character, word and sentence
+          counts will update as you write.
+        </p>
+      </div>
+
+      <!-- Text input area -->
+      <div class="input-section">
+        <div class="section-heading">
+          <h2>Your text</h2>
+          <span class="empty-message" id="empty-message">
+            No text yet - start typing below.
+          </span>
+        </div>
+
+        <label class="visually-hidden" for="text-input">Write or paste your text</label>
+        <textarea
+          id="text-input"
+          rows="8"
+          placeholder="Start typing or paste your text here..."
+          spellcheck="false"
+        ></textarea>
+
+        <div class="toolbar">
+          <p class="action-status" id="action-status" role="status" aria-live="polite"></p>
+
+          <div class="button-group">
+            <button type="button" class="button button-secondary" id="clear-button">
+              Clear text
+            </button>
+            <button type="button" class="button button-primary" id="copy-button">
+              Copy text
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Counter dashboard -->
+      <div class="stats-section">
+        <p class="eyebrow">Live statistics</p>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-label">Characters</p>
+            <p class="stat-value" id="character-count">0</p>
+            <p class="stat-note">Including spaces</p>
+          </article>
+
+          <article class="stat-card">
+            <p class="stat-label">Words</p>
+            <p class="stat-value" id="word-count">0</p>
+            <p class="stat-note">Separated by spaces</p>
+          </article>
+
+          <article class="stat-card">
+            <p class="stat-label">Sentences</p>
+            <p class="stat-value" id="sentence-count">0</p>
+            <p class="stat-note">Ending in . ! or ?</p>
+          </article>
+        </div>
+
+        <p class="summary" id="summary" aria-live="polite">
+          Your summary will appear here once you start typing.
+        </p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Built with HTML, CSS and JavaScript.</p>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
